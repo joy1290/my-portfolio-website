@@ -4,7 +4,8 @@
     font-family: "Open Sans", sans-serif;
 }
 img{
-    max-width:500%;
+    max-width:100%;
+    height: auto;
 }
 .common-btn{
     background-color:#FD6E0A;
@@ -196,7 +197,7 @@ hr {
 .gallery img{
     height: 100%;
     width:100%;
-    ovject-fit:cover;
+    object-fit:cover;
 }
 .box-1 {
   grid-area: one;
@@ -219,7 +220,7 @@ hr {
 
 
 
-/* Footer */
+
 footer {
   margin-top: 80px;
   display: grid;
@@ -230,8 +231,6 @@ footer {
   border-radius: 12px;
   align-items: center;
 }
-
-/* LEFT SIDE */
 .footer-left h2 {
   font-size: 28px;
   margin-bottom: 10px;
@@ -243,7 +242,6 @@ footer {
   line-height: 1.6;
 }
 
-/* SOCIAL ICONS */
 .footer-icon-parent {
   margin-top: 20px;
 }
@@ -269,8 +267,6 @@ footer {
   color: white;
   transform: translateY(-3px);
 }
-
-/* RIGHT SIDE FORM */
 footer form {
   background: #ffffff;
   padding: 30px;
@@ -282,7 +278,6 @@ footer form h2 {
   margin-bottom: 15px;
 }
 
-/* INPUTS */
 footer form input,
 footer form textarea {
   width: 100%;
@@ -295,15 +290,167 @@ footer form textarea {
   transition: 0.3s;
 }
 
-/* FOCUS EFFECT */
 footer form input:focus,
 footer form textarea:focus {
   border-color: #fd6e0a;
   box-shadow: 0 0 0 2px rgba(253, 110, 10, 0.1);
 }
 
-/* TEXTAREA */
 footer form textarea {
   min-height: 120px;
   resize: vertical;
+}
+@media (max-width: 992px) {
+
+    .container{
+        width:90%;
+    }
+
+    .hero-parent{
+        flex-direction: column;
+        text-align: center;
+        gap:30px;
+        padding:40px 0;
+    }
+
+    .hero-left{
+        order:2;
+    }
+
+    .hero-right{
+        order:1;
+    }
+
+    .hero-right img{
+        width:100%;
+        max-width:400px;
+    }
+
+    .about-box-parent{
+        display:grid;
+        grid-template-columns:repeat(2,1fr);
+        gap:15px;
+    }
+
+    .what-i-do-card-container{
+        display:grid;
+        grid-template-columns:repeat(2,1fr);
+        gap:20px;
+    }
+
+    .resume-container{
+        flex-direction:column;
+        gap:30px;
+    }
+
+    .gallery{
+        grid-template-columns:repeat(2,1fr);
+        grid-template-areas:
+        "one two"
+        "three four"
+        "five six";
+        grid-auto-rows:220px;
+    }
+
+    footer{
+        grid-template-columns:1fr;
+        padding:40px 25px;
+    }
+
+}
+
+
+@media (max-width: 768px){
+
+    nav{
+        flex-direction:column;
+        gap:20px;
+        align-items:center;
+    }
+
+    nav ul{
+        flex-direction:column;
+        gap:15px;
+    }
+
+    .hero-left h2{
+        font-size:32px;
+    }
+
+    .hero-left p{
+        font-size:22px;
+    }
+
+    .common-btn,
+    .outline-btn,
+    .btn{
+        width:100%;
+        margin-top:10px;
+    }
+
+    .about-parent{
+        padding:30px 20px;
+    }
+
+    .about-box-parent{
+        grid-template-columns:1fr;
+    }
+
+    .what-i-do-card-container{
+        grid-template-columns:1fr;
+    }
+
+    .gallery{
+        display:grid;
+        grid-template-columns:1fr;
+        grid-template-areas:
+        "one"
+        "two"
+        "three"
+        "four"
+        "five"
+        "six";
+        grid-auto-rows:250px;
+    }
+
+    .resume{
+        width:95%;
+    }
+
+    footer{
+        padding:25px 15px;
+    }
+
+    .footer-left h2,
+    footer form h2{
+        font-size:24px;
+    }
+
+}
+
+@media (max-width:480px){
+
+    .logo{
+        font-size:24px;
+    }
+
+    .hero-left h2{
+        font-size:28px;
+    }
+
+    .hero-left p{
+        font-size:18px;
+    }
+
+    .common-btn,
+    .outline-btn,
+    .btn{
+        font-size:18px;
+        padding:12px;
+    }
+
+    .gallery{
+        grid-auto-rows:220px;
+    }
+
 }
